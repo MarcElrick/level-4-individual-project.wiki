@@ -6,7 +6,7 @@ Welcome to the level-4-individual-project wiki!
 
 ### Development Templates 💻 
 - [Commit Message Template](https://github.com/MarcElrick/level-4-individual-project/wiki/Commit-Message-Template)
-- [Merge Template](https://github.com/MarcElrick/level-4-individual-project/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template_standard.md)
+- [Pull Request Template](https://github.com/MarcElrick/level-4-individual-project/blob/master/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md)
 
 ### Other Documents 📄 
  - [Timelog ⏲️](https://github.com/MarcElrick/level-4-individual-project/blob/master/timelog.md)
