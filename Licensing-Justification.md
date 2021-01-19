@@ -10,6 +10,7 @@ This document plainly looks at all dependencies of the software and keeps a reco
 | scipy | BSD (Credit required) |
 | XlsxWriter | BSD(Credit required) |
 | numpy | BSD |
+| jsonpickle | BSD | 
 
 ## Collapsible Section
 The code within collapsible_section.py is taken from [https://github.com/Ganar-lab/qt-collapsible-section](https://github.com/Ganar-lab/qt-collapsible-section) and is licensed under the GPL 3 license. 
